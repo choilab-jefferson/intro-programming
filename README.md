@@ -10,7 +10,7 @@ Variables, conditionals, loops, functions, collections, file I/O, OOP, and plott
 > - *Historical curriculum reference: VSU CSCI 150 (Fall 2020)*
 
 
-### Module 1 — Core Syntax & Control Flow
+### Module 1: Core Syntax & Control Flow
 
 | Chapter | What you learn |
 |---|---|
@@ -18,21 +18,21 @@ Variables, conditionals, loops, functions, collections, file I/O, OOP, and plott
 | [Conditionals & Boolean Logic](Chapter02_Conditionals_and_Boolean_Logic.ipynb) | `if`/`elif`/`else`, boolean operators, leap-year & grade rules |
 | [Loops & Iteration](Chapter03_Loops_and_Iteration.ipynb) | `for`/`while`, accumulators, FizzBuzz, Collatz sequence |
 
-### Module 2 — Functions & Data Collections
+### Module 2: Functions & Data Collections
 
 | Chapter | What you learn |
 |---|---|
 | [Functions & Decomposition](Chapter04_Functions_and_Decomposition.ipynb) | Parameters, defaults, docstrings, Newton gravity formula |
 | [Lists, Strings & Dictionaries](Chapter05_Lists_Strings_and_Dictionaries.ipynb) | Slicing, palindrome checker, class grade dictionary |
 
-### Module 3 — Files, Safety & Objects
+### Module 3: Files, Safety & Objects
 
 | Chapter | What you learn |
 |---|---|
 | [File I/O & Exceptions](Chapter06_File_IO_and_Exceptions.ipynb) | `with open()`, `csv.DictReader`, `try`/`except` |
 | [Introduction to OOP](Chapter07_Intro_OOP.ipynb) | Classes, `__init__`, instance attributes, methods |
 
-### Module 4 — Visualization
+### Module 4: Visualization
 
 | Chapter | What you learn |
 |---|---|
