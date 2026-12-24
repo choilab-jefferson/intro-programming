@@ -4,8 +4,7 @@
 
 Variables, conditionals, loops, functions, collections, file I/O, OOP, and plotting with Python.
 
-> **Copyright & Open License:** All text, Python code, exercises, and generated figures in this repository are **newly authored original works** prepared for open public release. No third-party textbook text, publisher figures, vendor lab manuals, or student records are included.
-> - Code: **MIT License** · Narrative & diagrams: **CC BY 4.0**
+> **License:** MIT (code) · CC BY 4.0 (text & diagrams)
 > - Web Lecture Notes: [https://qradiomics.com/courses/programming/#lecture-notes](https://qradiomics.com/courses/programming/#lecture-notes)
 > - *Historical curriculum reference: VSU CSCI 150 (Fall 2020)*
 
