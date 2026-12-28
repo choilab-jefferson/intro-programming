@@ -6,7 +6,6 @@ Variables, conditionals, loops, functions, collections, file I/O, OOP, and plott
 
 > **License:** MIT (code) · CC BY 4.0 (text & diagrams)
 > - Web Lecture Notes: [https://qradiomics.com/courses/programming/#lecture-notes](https://qradiomics.com/courses/programming/#lecture-notes)
-> - *Historical curriculum reference: VSU CSCI 150 (Fall 2020)*
 
 
 ### Module 1: Core Syntax & Control Flow
